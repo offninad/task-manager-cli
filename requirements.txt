@@ -1,0 +1,2 @@
+# Task Manager CLI uses only the Python standard library.
+# This file exists for convention and future dependencies.
